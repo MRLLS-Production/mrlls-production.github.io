@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expérience - Noa Morel-Lluis</title>
+<meta name="description" content="Réalisations audiovisuelles à Toulouse">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MRLLS Production">
+<meta property="og:title" content="MRLLS Production">
+<meta property="og:description" content="Réalisations audiovisuelles à Toulouse">
+<meta property="og:image" content="https://mrlls.netlify.app/assets/apercu.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<script>
+(function(){var m={"index.html": "", "experience.html": "experience", "portfolio.html": "portfolio", "contact.html": "contact"};var p=location.pathname.split('/').pop()||'index.html';
+if(window.matchMedia&&matchMedia('(max-width: 700px)').matches&&m[p]!==undefined){location.replace('m.html'+(m[p]?'#'+m[p]:''));}})();
+</script>
+<script src="js/dc-lite.js"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Inter+Tight:wght@800&amp;family=Space+Grotesk:wght@500;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#ffffff}a:hover{color:#b8b8b8}
+.mrlls{display:inline-block;letter-spacing:-0.01em;transition:letter-spacing .6s ease;animation:mrlls-color 6s ease-in-out infinite}
+.mrlls:hover,.mrlls:focus-visible{letter-spacing:0.08em}
+.mrlls-txt{color:#ffffff}
+.mrlls:hover .mrlls-txt,.mrlls:focus-visible .mrlls-txt{color:inherit}
+.mrlls-dot{display:inline-block}
+.mrlls:hover .mrlls-dot{animation:mrlls-hop 1.2s ease-in-out infinite}
+@keyframes mrlls-color{0%,100%{color:#a78bfa}33%{color:#fb923c}66%{color:#4ade80}}
+@keyframes mrlls-hop{0%,100%{transform:translateY(0)}50%{transform:translateY(-0.18em)}}
+@media (prefers-reduced-motion: reduce){.mrlls,.mrlls:hover{animation:none;color:#a78bfa}.mrlls:hover .mrlls-dot{animation:none}}
+.defile{animation:defile 36s linear infinite}
+.defile:hover{animation-play-state:paused}
+@keyframes defile{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion: reduce){.defile{animation:none}}
+.tl .mk{transition:background-color .3s ease}
+.tl:hover,.tl:focus{z-index:5}
+.tl:hover .mk,.tl:focus-visible .mk{background:#ffffff !important}
+.tl .tip{display:none;flex-direction:column;gap:4px}
+.tl:hover .tip,.tl:focus .tip{display:flex}
+.tl:focus-visible{outline:2px solid #ffffff;outline-offset:2px}
+header:focus-within{transform:none !important}
+@media (prefers-reduced-motion: reduce){header{transition:none !important}}
+.pg{animation:pagein .7s ease both}
+@keyframes pagein{from{opacity:0}to{opacity:1}}
+.nl{position:relative}
+.nl:hover,.nl:focus-visible{color:#ffffff !important}
+.nl:not([aria-current])::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:1px;background:#ffffff;transform:scaleX(0);transform-origin:left;transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.nl:not([aria-current]):hover::after,.nl:not([aria-current]):focus-visible::after{transform:scaleX(1)}
+.rv-ready .rv{opacity:0;transform:translateY(28px)}
+.rv-ready .rv.in{opacity:1;transform:none;transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.nm{display:block;overflow:hidden;padding-bottom:0.06em}
+.nm>span{display:block;animation:nmup 1s cubic-bezier(.2,.7,.2,1) both}
+.nm:nth-child(2)>span{animation-delay:.18s}
+@keyframes nmup{from{transform:translateY(112%)}to{transform:none}}
+.rv-ready .rv .tl-bar{transform:scaleX(0);transform-origin:left}
+.rv-ready .rv.in .tl-bar{transform:none;transition:transform 1.1s cubic-bezier(.2,.7,.2,1) .35s,background-color .3s ease}
+.rv-ready .rv .tl-pt{transform:scale(0)}
+.rv-ready .rv.in .tl-pt{transform:none;transition:transform .5s cubic-bezier(.3,1.6,.5,1) 1.3s,background-color .3s ease}
+.rv-ready .rv.in .tl-p2{transition-delay:1.55s,0s}
+.rv-ready .rv .cas>*{opacity:0;transform:translateY(24px)}
+.rv-ready .rv.in .cas>*{opacity:1;transform:none;transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv-ready .rv.in .cas>*:nth-child(1){transition-delay:.2s}
+.rv-ready .rv.in .cas>*:nth-child(2){transition-delay:.35s}
+.rv-ready .rv.in .cas>*:nth-child(3){transition-delay:.5s}
+.rv-ready .rv.in .cas>*:nth-child(4){transition-delay:.65s}
+input,textarea{transition:border-color .35s ease,box-shadow .35s ease}
+input:focus,textarea:focus{outline:none;border-color:#ffffff !important;box-shadow:0 0 0 1px #ffffff}
+.sb{width:230px;transition:width .45s cubic-bezier(.2,.7,.2,1),background-color .3s ease}
+.sb span{white-space:nowrap;transition:opacity .2s ease}
+.sb svg{position:absolute;left:50%;top:50%;margin:-11px 0 0 -11px;stroke-dasharray:24;stroke-dashoffset:24}
+.sb.on{width:48px;background:#4ade80 !important}
+.sb.on span{opacity:0}
+.sb.on svg{stroke-dashoffset:0;transition:stroke-dashoffset .4s ease .35s}
+@media (prefers-reduced-motion: reduce){.pg,.nm>span{animation:none}.rv-ready .rv,.rv-ready .rv .cas>*,.rv-ready .rv .tl-bar,.rv-ready .rv .tl-pt{opacity:1;transform:none;transition:none}}
+.sw > div:first-child{transition:border-color .3s ease}
+.sw:hover > div:first-child,.sw:focus-visible > div:first-child{border-color:#ffffff !important}
+.tl-track,.tl-thumb{transition:height .2s ease,box-shadow .2s ease,background-color .2s ease}
+.tlbar:hover .tl-track,.tlbar:focus-visible .tl-track,.tlbar.drag .tl-track{height:6px !important;background:#3a3a3a !important}
+.tlbar:hover .tl-thumb,.tlbar:focus-visible .tl-thumb,.tlbar.drag .tl-thumb{height:8px !important;box-shadow:0 0 0 3px rgba(255,255,255,0.18),0 0 14px rgba(255,255,255,0.45)}
+.tlbar.drag{cursor:grabbing !important}
+.tlbar:focus-visible{outline:2px solid #ffffff;outline-offset:4px}
+#frise::-webkit-scrollbar{display:none}
+.sw{width:auto !important;min-width:96px}
+.sw span{white-space:nowrap;font-size:0.8125rem !important}
+.sw img{transition:transform .3s ease}
+.sw:hover img,.sw:focus-visible img{transform:scale(1.06)}
+.tl[hidden]{display:none !important}
+.cuptip{position:absolute;overflow:hidden;display:flex;align-items:center;justify-content:center;gap:8px;right:-15px;bottom:calc(100% + 22px);width:320px;max-width:72vw;box-sizing:border-box;white-space:normal;text-align:center;padding:10px 16px;background:#141414;border:1px solid #f5c542;color:#ffffff;font-size:0.8125rem;font-weight:600;visibility:hidden;opacity:0;pointer-events:none;transform:translateY(4px);transition:opacity .15s ease,transform .15s ease,visibility 0s linear .15s}
+.cup > svg:hover + .cuptip,.cup:has(> svg:hover) .cuptip{visibility:visible;opacity:1;transform:none;transition:opacity .15s ease,transform .15s ease,visibility 0s;animation:cupglow 2.4s ease-in-out infinite}
+.cuptip::before{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(245,197,66,0.22),transparent);transform:skewX(-20deg);pointer-events:none}
+.cup:has(> svg:hover) .cuptip::before{animation:cupshine 2.6s ease-in-out infinite}
+@keyframes cupshine{0%{left:-60%}60%,100%{left:130%}}
+@keyframes cupglow{0%,100%{box-shadow:0 0 0 rgba(245,197,66,0)}50%{box-shadow:0 0 14px rgba(245,197,66,0.35)}}
+.cup > svg{transition:transform .3s ease;transform-origin:50% 90%}
+.cup > svg:hover{animation:cupwiggle .9s ease-in-out infinite}
+@keyframes cupwiggle{0%,100%{transform:rotate(0) scale(1.08)}25%{transform:rotate(-9deg) scale(1.08)}75%{transform:rotate(9deg) scale(1.08)}}
+.cuptip .spk{position:absolute;width:5px;height:5px;background:#f5c542;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);opacity:0}
+.cup:has(> svg:hover) .cuptip .spk{animation:spk 1.8s ease-in-out infinite}
+.cuptip .spk:nth-of-type(2){animation-delay:.45s !important}
+.cuptip .spk:nth-of-type(3){animation-delay:.9s !important}
+.cuptip .spk:nth-of-type(4){animation-delay:1.35s !important}
+@keyframes spk{0%,100%{opacity:0;transform:scale(.4)}50%{opacity:1;transform:scale(1.4)}}
+@media (prefers-reduced-motion: reduce){.cup > svg:hover,.cup:has(> svg:hover) .cuptip,.cup:has(> svg:hover) .cuptip::before,.cup:has(> svg:hover) .cuptip .spk{animation:none}}
+.fm>div{display:flex !important;flex-wrap:wrap;justify-content:space-between;align-items:center !important;gap:6px 40px !important;padding:16px 0 !important}
+.fm>div>:first-child{flex:none;width:11rem;white-space:nowrap}
+.fm>div>:nth-child(2){flex:1 1 18rem;min-width:0}
+.fm>div>:last-child{flex:none;text-align:right;white-space:nowrap}
+
+@media (max-width: 700px){
+header>div{padding:12px 20px !important;gap:8px 16px !important}
+header nav{gap:18px !important;font-size:0.8125rem !important}
+header .mrlls{font-size:1.25rem !important}
+main [style*="max-width: 1200px"],main [style*="max-width: 1264px"],footer>div{padding-left:20px !important;padding-right:20px !important}
+main [style*="padding: 72px 32px"],main [style*="padding: 40px 32px"],main [style*="padding: 32px"]{padding-top:32px !important;padding-bottom:48px !important}
+main [style*="gap: 56px"]{gap:40px !important}
+main [style*="min-height: calc(100vh"]{min-height:0 !important;max-height:none !important;gap:28px !important}
+main a[style*="white-space: nowrap"]{white-space:normal !important;overflow-wrap:anywhere}
+main [style*="font-size: 5.5rem"]{font-size:4rem !important}
+main [style*="grid-template-columns: repeat(6, 1fr)"]{grid-template-columns:1fr 1fr !important}
+main [style*="grid-template-columns: repeat(6, 1fr)"]>*{grid-column:auto !important;grid-row:auto !important}
+main [style*="grid-template-columns: repeat(6, 1fr)"]>*:first-child{grid-column:1 / -1 !important}
+main [style*="minmax(300px, 1fr)"]{grid-template-columns:1fr !important}
+main [style*="gap: 40px 48px"]{gap:32px !important}
+.fm>div>:first-child{width:auto !important;flex-basis:100% !important}
+}
+</style>
+<style>a.mrlls{font-family:'Inter Tight',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif !important;font-weight:800 !important;font-size:1.5rem;text-decoration:none !important;line-height:1.2;padding:8px 0}a.mrlls .mrlls-txt{color:#ffffff}body{font-family:Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}@media (max-width: 700px){header>div{padding:8px 16px 0 !important;gap:0 !important}header nav{width:100%;justify-content:space-between;gap:0 !important;font-size:0.75rem !important;letter-spacing:0.04em !important}header .mrlls{font-size:1.25rem !important;white-space:nowrap}}</style>
+</head>
+<body>
+<template id="dc-root">
+<div class="pg" style="font-family: Inter, sans-serif; color: #ffffff; background: #000000; line-height: 1.5; min-height: 100vh; display: flex; flex-direction: column">
+<header style="position: sticky; top: 0; z-index: 30; background: #000000; border-bottom: 1px solid #2a2a2a; transition: transform 0.35s ease; transform: translateY({{ navY }})">
+<div style="max-width: 1200px; margin: 0 auto; padding: 20px 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<a href="index.html" class="mrlls" aria-label="MRLLS, retour à l'accueil" style="font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: 1.5rem; color: #ffffff; text-decoration: none; padding: 8px 0"><span class="mrlls-txt">MRLLS</span><span class="mrlls-dot">.</span></a>
+<nav style="display: flex; flex-wrap: wrap; gap: 32px; font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.06em">
+<a class="nl" href="index.html" style="color: #b8b8b8; text-decoration: none; padding: 12px 0">Accueil</a>
+<a class="nl" href="experience.html" aria-current="page" style="color: #ffffff; text-decoration: none; padding: 12px 0; border-bottom: 1px solid #ffffff">Expérience</a>
+<a class="nl" href="portfolio.html" style="color: #b8b8b8; text-decoration: none; padding: 12px 0">Portfolio</a>
+<a class="nl" href="contact.html" style="color: #b8b8b8; text-decoration: none; padding: 12px 0">Contact</a>
+</nav>
+</div>
+</header>
+
+<main style="flex-grow: 1">
+<div style="max-width: 1200px; margin: 0 auto; padding: 40px 32px 96px; display: flex; flex-direction: column; gap: 64px">
+<div style="display: flex; flex-direction: column; gap: 14px; margin-bottom: -24px">
+<h1 style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 0.95; letter-spacing: -0.01em; text-transform: uppercase">Expérience</h1>
+<p style="margin: 0; color: #b8b8b8; font-size: 1.0625rem; max-width: 46rem">Je me nourris de cinéma, de documentaire et de création web. Ce qui guide mon travail, c'est la lumière et la couleur : ce sont elles qui donnent une ambiance à l'image et qui portent l'émotion. Mais une belle image ne suffit pas. Elle doit faire réfléchir.</p>
+</div>
+
+<section class="rv" style="display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: flex-start; align-items: center; font-size: 0.9375rem; color: #b8b8b8">
+<h2 style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: 1.5rem; letter-spacing: 0; text-transform: uppercase; color: #ffffff">Timeline</h2>
+<p style="margin: 0; display: flex; flex-wrap: wrap; gap: 8px 20px; text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.8125rem"><span style="display: inline-flex; align-items: center; gap: 8px"><span aria-hidden="true" style="display: block; width: 10px; height: 10px; border-radius: 50%; background: #a78bfa"></span>Formation</span><span style="display: inline-flex; align-items: center; gap: 8px"><span aria-hidden="true" style="display: block; width: 10px; height: 10px; border-radius: 50%; background: #fb923c"></span>Expérience</span><span style="display: inline-flex; align-items: center; gap: 8px"><span aria-hidden="true" style="display: block; width: 10px; height: 10px; border-radius: 50%; background: #4ade80"></span>Projet</span></p>
+</div>
+<div id="frise" tabindex="0" aria-label="Frise chronologique : défilement horizontal" style="overflow-x: auto; padding-top: 180px; margin-top: -180px; padding-bottom: 8px; scrollbar-width: none">
+<div style="position: relative; width: 287%; box-sizing: border-box; padding: 0 22px">
+<div id="today" aria-hidden="true" style="position: absolute; top: 0; bottom: 0; left: 22px; width: 1px; background: #ffffff; pointer-events: none; z-index: 2"><span style="position: absolute; top: -20px; left: 6px; font-size: 0.6875rem; letter-spacing: 0.1em; text-transform: uppercase; color: #ffffff; white-space: nowrap">Aujourd'hui</span></div>
+<div style="position: relative; height: 36px; border-bottom: 1px solid #2a2a2a">
+<span style="position: absolute; left: 0%; bottom: 8px; transform: none; font-size: 0.8125rem; color: #b8b8b8; white-space: nowrap">Sept. 2025</span><span aria-hidden="true" style="position: absolute; left: 0%; bottom: 0; width: 1px; height: 6px; background: #4d4d4d"></span>
+<span style="position: absolute; left: 11.5%; bottom: 8px; transform: translateX(-50%); font-size: 0.8125rem; color: #b8b8b8; white-space: nowrap">Jan. 2026</span><span aria-hidden="true" style="position: absolute; left: 11.5%; bottom: 0; width: 1px; height: 6px; background: #4d4d4d"></span>
+<span style="position: absolute; left: 23.0%; bottom: 8px; transform: translateX(-50%); font-size: 0.8125rem; color: #b8b8b8; white-space: nowrap">Mai 2026</span><span aria-hidden="true" style="position: absolute; left: 23.0%; bottom: 0; width: 1px; height: 6px; background: #4d4d4d"></span>
+<span style="position: absolute; left: 34.84%; bottom: 8px; transform: translateX(-50%); font-size: 0.8125rem; color: #b8b8b8; white-space: nowrap">Sept. 2026</span><span aria-hidden="true" style="position: absolute; left: 34.84%; bottom: 0; width: 1px; height: 6px; background: #4d4d4d"></span>
+<span style="position: absolute; left: 46.34%; bottom: 8px; transform: translateX(-50%); font-size: 0.8125rem; color: #b8b8b8; white-space: nowrap">Jan. 2027</span><span aria-hidden="true" style="position: absolute; left: 46.34%; bottom: 0; width: 1px; height: 6px; background: #4d4d4d"></span>
+<span style="position: absolute; left: 57.84%; bottom: 8px; transform: translateX(-50%); font-size: 0.8125rem; color: #b8b8b8; white-space: nowrap">Mai 2027</span><span aria-hidden="true" style="position: absolute; left: 57.84%; bottom: 0; width: 1px; height: 6px; background: #4d4d4d"></span>
+<span style="position: absolute; left: 69.69%; bottom: 8px; transform: translateX(-50%); font-size: 0.8125rem; color: #b8b8b8; white-space: nowrap">Sept. 2027</span><span aria-hidden="true" style="position: absolute; left: 69.69%; bottom: 0; width: 1px; height: 6px; background: #4d4d4d"></span>
+<span style="position: absolute; left: 81.18%; bottom: 8px; transform: translateX(-50%); font-size: 0.8125rem; color: #b8b8b8; white-space: nowrap">Jan. 2028</span><span aria-hidden="true" style="position: absolute; left: 81.18%; bottom: 0; width: 1px; height: 6px; background: #4d4d4d"></span>
+<span style="position: absolute; left: 92.68%; bottom: 8px; transform: translateX(-50%); font-size: 0.8125rem; color: #b8b8b8; white-space: nowrap">Mai 2028</span><span aria-hidden="true" style="position: absolute; left: 92.68%; bottom: 0; width: 1px; height: 6px; background: #4d4d4d"></span>
+<span style="position: absolute; left: 100%; bottom: 8px; transform: translateX(-100%); font-size: 0.8125rem; color: #b8b8b8; white-space: nowrap">Juil. 2028</span><span aria-hidden="true" style="position: absolute; left: 100%; bottom: 0; width: 1px; height: 6px; background: #4d4d4d"></span>
+</div>
+<div style="position: relative; height: 80px; border-bottom: 1px solid #2a2a2a">
+<p style="position: sticky; left: 0; display: inline-block; margin: 10px 0 0; font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: #b8b8b8">Formation</p>
+<a href="https://www.ynov.com/formations/audiovisuel/bachelor-audiovisuel" class="tl" aria-label="Bachelor Chef de projet audiovisuel multi-technique, septembre 2025 - juillet 2028" style="position: absolute; left: 0.0%; width: 100.0%; top: 28px; height: 44px; padding: 0; border: 0; background: transparent; cursor: pointer; font: inherit; color: inherit; text-decoration: none; display: flex; align-items: center"><span class="mk tl-bar nofill" style="display: block; width: 100%; height: 16px; border-radius: 8px; background: #a78bfa"></span><span style="position: sticky; left: 0; width: 0; align-self: stretch; order: -1"><span class="tip" style="position: absolute; bottom: calc(100% - 4px); left: 0; width: 320px; max-width: 72vw; box-sizing: border-box; padding: 16px; background: #141414; border: 1px solid #4d4d4d; text-align: left; line-height: 1.4"><span style="color: #b8b8b8; font-size: 0.8125rem">Sept. 2025 - Juil. 2028</span><span style="font-weight: 600; font-size: 1rem">Bachelor : Chef de Projet Audiovisuel Multi-Technique</span><span style="font-size: 0.8125rem">Toulouse Ynov Campus</span><svg role="img" aria-label="Voir le site" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="position: absolute; right: 14px; bottom: 12px; display: block"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></span></span></a>
+</div>
+<div style="position: relative; height: 80px; border-bottom: 1px solid #2a2a2a">
+<p style="position: sticky; left: 0; display: inline-block; margin: 10px 0 0; font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: #b8b8b8">Expériences</p>
+<a href="https://skipy-merch.framer.website/about" target="_blank" rel="noopener" class="tl" aria-label="Ski'Py, pôle audiovisuel, 29 octobre 2025 - 21 mai 2026" style="text-decoration: none; position: absolute; left: 5.45%; width: 19.17%; top: 28px; height: 44px; padding: 0; border: 0; background: transparent; cursor: pointer; font: inherit; color: inherit; display: flex; align-items: center"><span class="mk tl-bar" style="display: block; width: 100%; height: 16px; border-radius: 8px; background: #fb923c; transition-delay: 1.45s, 0s"></span><span style="position: sticky; left: 0; width: 0; align-self: stretch; order: -1"><span class="tip" style="position: absolute; bottom: calc(100% - 4px); left: 0; width: 320px; max-width: 72vw; box-sizing: border-box; padding: 16px; background: #141414; border: 1px solid #4d4d4d; text-align: left; line-height: 1.4"><span style="color: #b8b8b8; font-size: 0.8125rem">29 Oct. 2025 - 21 Mai 2026</span><span style="font-weight: 600; font-size: 1rem">Ski'Py : Pôle Audiovisuel</span><span style="font-size: 0.8125rem">Ydays - Toulouse Ynov Campus</span><svg role="img" aria-label="Voir le site" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="position: absolute; right: 14px; bottom: 12px; display: block"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></span></span></a>
+<a href="https://rosexp.fr" target="_blank" rel="noopener" class="tl" aria-label="Rose XP - responsable du pôle audiovisuel, 1 - 4 octobre 2026" style="text-decoration: none; position: absolute; left: 37.12%; top: 28px; margin-left: -22px; width: 44px; height: 44px; justify-content: center; padding: 0; border: 0; background: transparent; cursor: pointer; font: inherit; color: inherit; display: flex; align-items: center"><span class="mk tl-pt" style="display: block; width: 16px; height: 16px; border-radius: 50%; background: #fb923c; transition-delay: 1.42s, 0s"></span><span class="tip" style="position: absolute; bottom: calc(100% - 4px); left: 0; width: 320px; max-width: 72vw; box-sizing: border-box; padding: 16px; background: #141414; border: 1px solid #4d4d4d; text-align: left; line-height: 1.4"><span style="color: #b8b8b8; font-size: 0.8125rem">1 - 4 Oct. 2026</span><span style="font-weight: 600; font-size: 1rem">Rose XP : Événement Caritatif</span><span style="font-size: 0.8125rem">OServ</span><svg role="img" aria-label="Voir le site" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="position: absolute; right: 14px; bottom: 12px; display: block"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></span></a>
+<a href="https://creatorstudio-ynov.netlify.app/" target="_blank" rel="noopener" class="tl" aria-label="Creator Studio, pôle audiovisuel, 28 octobre 2026 - 20 mai 2027" style="text-decoration: none; position: absolute; left: 39.66%; width: 19.17%; top: 28px; height: 44px; padding: 0; border: 0; background: transparent; cursor: pointer; font: inherit; color: inherit; display: flex; align-items: center"><span class="mk tl-bar" style="display: block; width: 100%; height: 16px; border-radius: 8px; background: #fb923c; transition-delay: 1.7s, 0s"></span><span style="position: sticky; left: 0; width: 0; align-self: stretch; order: -1"><span class="tip" style="position: absolute; bottom: calc(100% - 4px); left: 0; width: 320px; max-width: 72vw; box-sizing: border-box; padding: 16px; background: #141414; border: 1px solid #4d4d4d; text-align: left; line-height: 1.4"><span style="color: #b8b8b8; font-size: 0.8125rem">28 Oct. 2026 - 20 Mai 2027</span><span style="font-weight: 600; font-size: 1rem">Creator Studio : Pôle Audiovisuel</span><span style="font-size: 0.8125rem">Ydays - Toulouse Ynov Campus</span><svg role="img" aria-label="Voir le site" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="position: absolute; right: 14px; bottom: 12px; display: block"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></span></span></a>
+</div>
+<div style="position: relative; height: 96px; border-bottom: 1px solid #2a2a2a">
+<p style="position: sticky; left: 0; display: inline-block; margin: 10px 0 0; font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: #b8b8b8">Projets</p>
+<button type="button" class="tl" aria-label="Campagne Anti-Abandon, Le Fils, 2 - 19 septembre 2025" style="text-decoration: none; position: absolute; left: 0.09%; width: 1.60%; top: 24px; height: 28px; padding: 0; border: 0; background: transparent; cursor: pointer; font: inherit; color: inherit; display: flex; align-items: center"><span class="mk tl-bar" style="display: block; width: 100%; height: 12px; border-radius: 6px; background: #4ade80; transition-delay: 1.5s, 0s"></span><span class="tip" style="position: absolute; bottom: calc(100% - 4px); left: 0; width: 320px; max-width: 72vw; box-sizing: border-box; padding: 16px; background: #141414; border: 1px solid #4d4d4d; text-align: left; line-height: 1.4"><span style="color: #b8b8b8; font-size: 0.8125rem">2 - 19 Sept. 2025</span><span style="font-weight: 600; font-size: 1rem">Campagne Anti-Abandon : Le Fils</span><span style="font-size: 0.8125rem">Toulouse Ynov Campus</span></span></button>
+<button type="button" class="tl" aria-label="Challenge 48h, Addition Salée, 29 - 30 janvier 2026" style="position: absolute; left: 14.10%; top: 48px; margin-left: -22px; width: 44px; height: 44px; justify-content: center; padding: 0; border: 0; background: transparent; cursor: pointer; font: inherit; color: inherit; display: flex; align-items: center"><span class="mk tl-pt" style="display: block; width: 16px; height: 16px; border-radius: 50%; background: #4ade80; transition-delay: 1.8s, 0s"></span><span class="tip" style="position: absolute; bottom: calc(100% - 12px); left: 0; width: 320px; max-width: 72vw; box-sizing: border-box; padding: 16px; background: #141414; border: 1px solid #4d4d4d; text-align: left; line-height: 1.4"><span style="color: #b8b8b8; font-size: 0.8125rem">29 - 30 Jan. 2026</span><span style="font-weight: 600; font-size: 1rem">Challenge 48h : Addition Salée</span><span style="font-size: 0.8125rem">Toulouse Ynov Campus</span></span></button>
+<a href="le-bonheur-des-rues.html" class="tl" aria-label="Photo-Récit : Le Bonheur Des Rues, 23 septembre - 14 novembre 2025" style="text-decoration: none; position: absolute; left: 2.07%; width: 4.88%; top: 24px; height: 28px; padding: 0; border: 0; background: transparent; cursor: pointer; font: inherit; color: inherit; display: flex; align-items: center"><span class="mk tl-bar" style="display: block; width: 100%; height: 12px; border-radius: 6px; background: #4ade80; transition-delay: 1.54s, 0s"></span><span class="tip" style="position: absolute; bottom: calc(100% - 4px); left: 0; width: 320px; max-width: 72vw; box-sizing: border-box; padding: 16px; background: #141414; border: 1px solid #4d4d4d; text-align: left; line-height: 1.4"><span style="color: #b8b8b8; font-size: 0.8125rem">23 Sept. - 14 Nov. 2025</span><span style="font-weight: 600; font-size: 1rem">Photo-Récit : Le Bonheur Des Rues</span><span style="display: flex; justify-content: space-between; align-items: center; gap: 12px"><span style="font-size: 0.8125rem">Toulouse Ynov Campus</span><svg role="img" aria-label="Voir le projet" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="position: absolute; right: 14px; bottom: 12px; display: block"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></span></span></a>
+<a href="fast-life.html" class="tl" aria-label="Interview : Fast Life, 20 octobre 2025 - 9 janvier 2026" style="position: absolute; left: 4.61%; width: 7.61%; top: 56px; height: 28px; padding: 0; border: 0; background: transparent; cursor: pointer; font: inherit; color: inherit; text-decoration: none; display: flex; align-items: center"><span class="mk tl-bar" style="display: block; width: 100%; height: 12px; border-radius: 6px; background: #4ade80; transition-delay: 1.66s, 0s"></span><span class="tip" style="position: absolute; bottom: calc(100% - 4px); left: 0; width: 320px; max-width: 72vw; box-sizing: border-box; padding: 16px; background: #141414; border: 1px solid #4d4d4d; text-align: left; line-height: 1.4"><span style="color: #b8b8b8; font-size: 0.8125rem">20 Oct. 2025 - 9 Jan. 2026</span><span style="font-weight: 600; font-size: 1rem">Interview : Fast Life</span><span style="display: flex; justify-content: space-between; align-items: center; gap: 12px"><span style="font-size: 0.8125rem">Toulouse Ynov Campus</span><svg role="img" aria-label="Voir le projet" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="position: absolute; right: 14px; bottom: 12px; display: block"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></span></span></a>
+<button type="button" class="tl" aria-label="Bande-Annonce : Barbie, 9 décembre 2025 - 12 février 2026" style="position: absolute; left: 9.30%; width: 6.11%; top: 24px; height: 28px; padding: 0; border: 0; background: transparent; cursor: pointer; font: inherit; color: inherit; display: flex; align-items: center"><span class="mk tl-bar" style="display: block; width: 100%; height: 12px; border-radius: 6px; background: #4ade80; transition-delay: 1.78s, 0s"></span><span class="tip" style="position: absolute; bottom: calc(100% - 4px); left: 0; width: 320px; max-width: 72vw; box-sizing: border-box; padding: 16px; background: #141414; border: 1px solid #4d4d4d; text-align: left; line-height: 1.4"><span style="color: #b8b8b8; font-size: 0.8125rem">9 Déc. 2025 - 12 Fév. 2026</span><span style="font-weight: 600; font-size: 1rem">Bande-Annonce : Barbie</span><span style="font-size: 0.8125rem">Toulouse Ynov Campus</span></span></button>
+<button type="button" class="tl" aria-label="Clip : Mai, Vidéo Club, 9 février - 3 avril 2026" style="position: absolute; left: 15.13%; width: 4.98%; top: 56px; height: 28px; padding: 0; border: 0; background: transparent; cursor: pointer; font: inherit; color: inherit; display: flex; align-items: center"><span class="mk tl-bar" style="display: block; width: 100%; height: 12px; border-radius: 6px; background: #4ade80; transition-delay: 2.02s, 0s"></span><span class="tip" style="position: absolute; bottom: calc(100% - 4px); left: 0; width: 320px; max-width: 72vw; box-sizing: border-box; padding: 16px; background: #141414; border: 1px solid #4d4d4d; text-align: left; line-height: 1.4"><span style="color: #b8b8b8; font-size: 0.8125rem">9 Fév. - 3 Avr. 2026</span><span style="font-weight: 600; font-size: 1rem">Clip : Mai, Vidéo Club</span><span style="font-size: 0.8125rem">Toulouse Ynov Campus</span></span></button>
+<a href="in-medias-res.html" class="tl" aria-label="Court-Métrage : In Medias Res, 26 mars - 19 juin 2026" style="position: absolute; left: 19.36%; width: 7.99%; top: 24px; height: 28px; padding: 0; border: 0; background: transparent; cursor: pointer; font: inherit; color: inherit; text-decoration: none; display: flex; align-items: center"><span class="mk tl-bar" style="display: block; width: 100%; height: 12px; border-radius: 6px; background: #4ade80; transition-delay: 2.14s, 0s"></span><span class="tip" style="position: absolute; bottom: calc(100% - 4px); left: 0; width: 320px; max-width: 72vw; box-sizing: border-box; padding: 16px; background: #141414; border: 1px solid #4d4d4d; text-align: left; line-height: 1.4"><span style="color: #b8b8b8; font-size: 0.8125rem">26 Mars - 19 Juin 2026</span><span style="font-weight: 600; font-size: 1rem">Court-Métrage : In Medias Res</span><span style="display: flex; justify-content: space-between; align-items: center; gap: 12px"><span style="font-size: 0.8125rem">Toulouse Ynov Campus</span><svg role="img" aria-label="Voir le projet" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="position: absolute; right: 14px; bottom: 12px; display: block"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></span><span class="cup" style="position: absolute; top: 14px; right: 14px; display: inline-flex"><svg role="img" aria-label="Yfest : Prix du Meilleur Court-Métrage" width="18" height="18" viewBox="0 0 24 24" style="flex: none"><path d="M7 3h10v3h3v2a4 4 0 0 1-4 4h-.3A5 5 0 0 1 13 14.8V18h3v3H8v-3h3v-3.2A5 5 0 0 1 8.3 12H8a4 4 0 0 1-4-4V6h3V3zm-1 5a2 2 0 0 0 1 1.7V8H6zm12 0v1.7A2 2 0 0 0 18 8z" fill="#f5c542"></path></svg><span class="cuptip"><span class="spk" style="top: 6px; left: 14px"></span><span class="spk" style="bottom: 6px; left: 40%"></span><span class="spk" style="top: 8px; right: 18%"></span><span class="spk" style="bottom: 7px; right: 12px"></span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" style="flex: none"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 20.9l1.6-7L2 9.2l7.1-.6z" fill="#f5c542"></path></svg><span>Yfest : Prix du Meilleur Court-Métrage</span></span></span></span></a>
+<button type="button" class="tl" aria-label="Publicité : DeepEyes, 2 septembre - 15 octobre 2026" style="position: absolute; left: 34.40%; width: 4.04%; top: 24px; height: 28px; padding: 0; border: 0; background: transparent; cursor: pointer; font: inherit; color: inherit; display: flex; align-items: center"><span class="mk tl-bar" style="display: block; width: 100%; height: 12px; border-radius: 6px; background: #4ade80; transition-delay: 2.26s, 0s"></span><span class="tip" style="position: absolute; bottom: calc(100% - 4px); left: 0; width: 320px; max-width: 72vw; box-sizing: border-box; padding: 16px; background: #141414; border: 1px solid #4d4d4d; text-align: left; line-height: 1.4"><span style="color: #b8b8b8; font-size: 0.8125rem">2 Sept. - 15 Oct. 2026</span><span style="font-weight: 600; font-size: 1rem">Publicité : DeepEyes</span><span style="font-size: 0.8125rem">Toulouse Ynov Campus</span></span></button>
+<a href="5-etoiles.html" class="tl" aria-label="Podcast : 5 Étoiles, 9 octobre - 16 novembre 2026" style="position: absolute; left: 37.88%; width: 3.57%; top: 56px; height: 28px; padding: 0; border: 0; background: transparent; cursor: pointer; font: inherit; color: inherit; text-decoration: none; display: flex; align-items: center"><span class="mk tl-bar" style="display: block; width: 100%; height: 12px; border-radius: 6px; background: #4ade80; transition-delay: 2.38s, 0s"></span><span class="tip" style="position: absolute; bottom: calc(100% - 4px); left: 0; width: 320px; max-width: 72vw; box-sizing: border-box; padding: 16px; background: #141414; border: 1px solid #4d4d4d; text-align: left; line-height: 1.4"><span style="color: #b8b8b8; font-size: 0.8125rem">9 Oct. - 16 Nov. 2026</span><span style="font-weight: 600; font-size: 1rem">Podcast : 5 Étoiles</span><span style="display: flex; justify-content: space-between; align-items: center; gap: 12px"><span style="font-size: 0.8125rem">Toulouse Ynov Campus</span><svg role="img" aria-label="Voir le projet" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="position: absolute; right: 14px; bottom: 12px; display: block"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></span></span></a>
+<button type="button" class="tl" aria-label="Streaming, 9 novembre 2026 - 4 janvier 2027" style="position: absolute; left: 40.79%; width: 5.26%; top: 24px; height: 28px; padding: 0; border: 0; background: transparent; cursor: pointer; font: inherit; color: inherit; display: flex; align-items: center"><span class="mk tl-bar" style="display: block; width: 100%; height: 12px; border-radius: 6px; background: transparent; box-sizing: border-box; border: 2px solid #4ade80; transition-delay: 2.5s, 0s"></span><span class="tip" style="position: absolute; bottom: calc(100% - 4px); left: 0; width: 320px; max-width: 72vw; box-sizing: border-box; padding: 16px; background: #141414; border: 1px solid #4d4d4d; text-align: left; line-height: 1.4"><span style="color: #b8b8b8; font-size: 0.8125rem">9 Nov. 2026 - 4 Jan. 2027</span><span style="font-weight: 600; font-size: 1rem">Streaming : Chat'tourne</span><span style="font-size: 0.8125rem">Toulouse Ynov Campus</span></span></button>
+<button type="button" class="tl" aria-label="Portrait, 5 janvier - 2 mars 2027" style="position: absolute; left: 46.15%; width: 5.26%; top: 56px; height: 28px; padding: 0; border: 0; background: transparent; cursor: pointer; font: inherit; color: inherit; display: flex; align-items: center"><span class="mk tl-bar" style="display: block; width: 100%; height: 12px; border-radius: 6px; background: transparent; box-sizing: border-box; border: 2px solid #4ade80; transition-delay: 2.62s, 0s"></span><span class="tip" style="position: absolute; bottom: calc(100% - 4px); left: 0; width: 320px; max-width: 72vw; box-sizing: border-box; padding: 16px; background: #141414; border: 1px solid #4d4d4d; text-align: left; line-height: 1.4"><span style="color: #b8b8b8; font-size: 0.8125rem">5 Jan. - 2 Mars 2027</span><span style="font-weight: 600; font-size: 1rem">Portrait</span><span style="font-size: 0.8125rem">Toulouse Ynov Campus</span></span></button>
+<button type="button" class="tl" aria-label="Court-Métrage, 4 mars - 18 juin 2027" style="position: absolute; left: 51.60%; width: 9.96%; top: 24px; height: 28px; padding: 0; border: 0; background: transparent; cursor: pointer; font: inherit; color: inherit; display: flex; align-items: center"><span class="mk tl-bar" style="display: block; width: 100%; height: 12px; border-radius: 6px; background: transparent; box-sizing: border-box; border: 2px solid #4ade80; transition-delay: 2.74s, 0s"></span><span class="tip" style="position: absolute; bottom: calc(100% - 4px); left: 0; width: 320px; max-width: 72vw; box-sizing: border-box; padding: 16px; background: #141414; border: 1px solid #4d4d4d; text-align: left; line-height: 1.4"><span style="color: #b8b8b8; font-size: 0.8125rem">4 Mars - 18 Juin 2027</span><span style="font-weight: 600; font-size: 1rem">Court-Métrage</span><span style="font-size: 0.8125rem">Toulouse Ynov Campus</span></span></button>
+</div>
+</div>
+</div>
+<div class="tlbar {{ tbDrag }}" role="scrollbar" aria-controls="frise" aria-orientation="horizontal" aria-label="Se déplacer dans la frise" aria-valuemin="0" aria-valuemax="100" aria-valuenow="{{ tbNow }}" tabindex="0" onPointerDown="{{ barDown }}" onKeyDown="{{ barKey }}" style="position: relative; height: 24px; margin: 0 22px; cursor: grab; touch-action: none">
+<div class="tl-track" style="position: absolute; left: 0; right: 0; top: 50%; height: 4px; transform: translateY(-50%); background: #4d4d4d; border-radius: 4px"></div>
+<div class="tl-thumb" style="position: absolute; top: 50%; left: {{ tbL }}; width: {{ tbW }}; height: 8px; transform: translateY(-50%); background: #ffffff; border-radius: 4px"></div>
+</div>
+</section>
+
+<section class="rv" style="display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: 1.5rem; letter-spacing: 0; text-transform: uppercase">Formation</h2>
+<div class="fm" style="display: flex; flex-direction: column">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px 32px; padding: 22px 0; border-top: 1px solid #2a2a2a">
+<p style="margin: 0; color: #b8b8b8">Sept. 2025 - Juil. 2028</p>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<p style="margin: 0; font-weight: 600; font-size: 1.125rem">Bachelor : Chef de Projet Audiovisuel Multi-Technique</p>
+<p style="margin: 0; color: #b8b8b8; font-size: 0.9375rem">Titre RNCP40666</p>
+</div>
+<p style="margin: 0; color: #b8b8b8">Ynov Campus, Toulouse</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px 32px; padding: 22px 0; border-top: 1px solid #2a2a2a">
+<p style="margin: 0; color: #b8b8b8">Fév. 2024</p>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<p style="margin: 0; font-weight: 600; font-size: 1.125rem">PSC1</p>
+<p style="margin: 0; color: #b8b8b8; font-size: 0.9375rem">Prévention et Secours Civiques de Niveau 1</p>
+</div>
+<p style="margin: 0; color: #b8b8b8">La Ligue 66, Perpignan</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px 32px; padding: 22px 0; border-top: 1px solid #2a2a2a">
+<p style="margin: 0; color: #b8b8b8">Juil. 2023</p>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<p style="margin: 0; font-weight: 600; font-size: 1.125rem">Baccalauréat Général</p>
+<p style="margin: 0; color: #b8b8b8; font-size: 0.9375rem">Spécialités SI et SVT</p>
+</div>
+<p style="margin: 0; color: #b8b8b8">Lycée Charles Renouvier, Prades</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px 32px; padding: 22px 0; border-top: 1px solid #2a2a2a; border-bottom: 1px solid #2a2a2a">
+<p style="margin: 0; color: #b8b8b8">Mai 2019</p>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<p style="margin: 0; font-weight: 600; font-size: 1.125rem">BIA</p>
+<p style="margin: 0; color: #b8b8b8; font-size: 0.9375rem">Brevet d'Initiation Aéronautique</p>
+</div>
+<p style="margin: 0; color: #b8b8b8">Collège Jean Moulin, Perpignan</p>
+</div>
+</div>
+</section>
+
+<section class="rv" style="display: flex; flex-direction: column; gap: 24px">
+<h2 style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: 1.5rem; letter-spacing: 0; text-transform: uppercase">Compétences</h2>
+<div class="cas" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px 48px">
+<div style="display: flex; flex-direction: column; gap: 40px">
+<div style="padding: 0; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-size: 1.125rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em">Savoir-Faire</h3>
+<p style="margin: 0; color: #b8b8b8; font-size: 0.9375rem; line-height: 1.7; font-weight: 400; text-align: justify">Terrain de prédilection : la réalisation, la direction de la photographie et l'étalonnage, de la conception du plan jusqu'à sa teinte finale. Comprendre l'intention, la traduire, préparer le tournage dans le détail, puis affiner en post-production jusqu'à ce que chaque plan serve le propos. Une connaissance de toutes les étapes, de l'écriture au livrable, pour anticiper les besoins de chaque poste.</p>
+</div>
+<div style="padding: 0; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-size: 1.125rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em">Savoir-Être</h3>
+<p style="margin: 0; color: #b8b8b8; font-size: 0.9375rem; line-height: 1.7; text-align: justify">Curieux et rapide dans l'apprentissage, prêt à prendre en main un nouvel outil ou un nouveau poste. Serein face aux imprévus, sur un tournage comme en direct, avec le réflexe de chercher la solution. Un bon sens du collectif : écouter, faire circuler l'information et aider chacun à trouver sa place dans l'équipe. Exigeant et attentif au détail, du rangement des rushes jusqu'aux dernières retouches.</p>
+</div>
+<div style="padding: 0; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-size: 1.125rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em">Langues</h3>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 32px"><div style="display: flex; flex-direction: column; gap: 6px"><div style="display: flex; justify-content: space-between; font-size: 0.9375rem"><span>Français</span><span style="color: #b8b8b8">Langue maternelle</span></div><div aria-hidden="true" style="height: 4px; background: #2a2a2a; border-radius: 2px"><div style="width: 100%; height: 100%; background: #ffffff; border-radius: 2px"></div></div></div><div style="display: flex; flex-direction: column; gap: 6px"><div style="display: flex; justify-content: space-between; font-size: 0.9375rem"><span>Anglais</span><span style="color: #b8b8b8">B2</span></div><div aria-hidden="true" style="height: 4px; background: #2a2a2a; border-radius: 2px"><div style="width: 67%; height: 100%; background: #ffffff; border-radius: 2px"></div></div></div><div style="display: flex; flex-direction: column; gap: 6px"><div style="display: flex; justify-content: space-between; font-size: 0.9375rem"><span>Catalan</span><span style="color: #b8b8b8">B2</span></div><div aria-hidden="true" style="height: 4px; background: #2a2a2a; border-radius: 2px"><div style="width: 67%; height: 100%; background: #ffffff; border-radius: 2px"></div></div></div><div style="display: flex; flex-direction: column; gap: 6px"><div style="display: flex; justify-content: space-between; font-size: 0.9375rem"><span>Espagnol</span><span style="color: #b8b8b8">B1</span></div><div aria-hidden="true" style="height: 4px; background: #2a2a2a; border-radius: 2px"><div style="width: 50%; height: 100%; background: #ffffff; border-radius: 2px"></div></div></div></div>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 40px">
+<div style="padding: 0; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-size: 1.125rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em">Matériel</h3>
+<div style="display: flex; flex-direction: column"><div style="display: flex; flex-direction: column; gap: 4px; padding: 10px 0; border-top: 1px solid #2a2a2a"><span style="font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: #b8b8b8">Image</span><span style="font-size: 0.9375rem; color: #ffffff; line-height: 1.5">Sony A7S III, FX3, FX6, Blackmagic Pocket, Canon EOS</span></div><div style="display: flex; flex-direction: column; gap: 4px; padding: 10px 0; border-top: 1px solid #2a2a2a"><span style="font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(184, 184, 184)">Son</span><span style="font-size: 0.9375rem; color: rgb(255, 255, 255); line-height: 1.5">Zoom F6, H5, H8 ; micros canon et HF (Rode, Sennheiser, Shure)</span></div><div style="display: flex; flex-direction: column; gap: 4px; padding: 10px 0; border-top: 1px solid #2a2a2a"><span style="font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(184, 184, 184)">Lumière</span><span style="font-size: 0.9375rem; color: rgb(255, 255, 255); line-height: 1.5">Aputure, Nanlite, Ledgo et modeleurs</span></div><div style="display: flex; flex-direction: column; gap: 4px; padding: 10px 0; border-top: 1px solid #2a2a2a"><span style="font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(184, 184, 184)">Machinerie</span><span style="font-size: 0.9375rem; color: rgb(255, 255, 255); line-height: 1.5">Stabilisateurs, Follow Focus, Hydra Alien, Dolly, Rig épaule</span></div><div style="display: flex; flex-direction: column; gap: 4px; padding: 10px 0; border-top: 1px solid #2a2a2a; border-bottom: 1px solid #2a2a2a"><span style="font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(184, 184, 184)">Régie (notions)</span><span style="font-size: 0.9375rem; color: rgb(255, 255, 255); line-height: 1.5">ATEM, Console SQ5</span></div></div>
+</div>
+<div style="padding: 0; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-size: 1.125rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em">Logiciels</h3>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 8px; padding: 6px 0">
+<a class="sw" target="_blank" rel="noopener" href="https://www.blackmagicdesign.com/fr/products/davinciresolve" aria-label="DaVinci Resolve, site officiel" style="display: flex; flex-direction: column; gap: 8px; align-items: center; color: #ffffff; text-decoration: none; padding: 4px 0"><img src="assets/17348556d88ee9248c8d796f075e6fff.png" alt="" style="width: 48px; height: 48px; display: block; object-fit: contain"><span style="text-align: center">DaVinci Resolve</span></a>
+<a class="sw" target="_blank" rel="noopener" href="https://www.adobe.com/fr/creativecloud.html" aria-label="Suite Adobe (Premiere Pro, After Effects, Photoshop, Lightroom), site officiel" title="Premiere Pro, After Effects, Photoshop, Lightroom" style="display: flex; flex-direction: column; gap: 8px; align-items: center; color: #ffffff; text-decoration: none; padding: 4px 0"><img src="assets/b2d0f0ef5aee2e1d673fade62d483315.png" alt="" style="width: 48px; height: 48px; display: block; object-fit: contain"><span style="text-align: center">Suite Adobe</span></a>
+<a class="sw" target="_blank" rel="noopener" href="https://www.krotosaudio.com/" aria-label="Krotos, site officiel" style="display: flex; flex-direction: column; gap: 8px; align-items: center; color: #ffffff; text-decoration: none; padding: 4px 0"><img src="assets/b9bc85d62620f3ec49ffddb7bc62234a.png" alt="" style="width: 48px; height: 48px; display: block; object-fit: contain"><span style="text-align: center">Krotos</span></a>
+<a class="sw" target="_blank" rel="noopener" href="https://obsproject.com/fr" aria-label="OBS, site officiel" style="display: flex; flex-direction: column; gap: 8px; align-items: center; color: #ffffff; text-decoration: none; padding: 4px 0"><img src="assets/21dda4ec31556bcd6c9d6ae77d57848b.png" alt="" style="width: 48px; height: 48px; display: block; object-fit: contain"><span style="text-align: center">OBS</span></a>
+<a class="sw" target="_blank" rel="noopener" href="https://www.canva.com/fr_fr/" aria-label="Canva, site officiel" style="display: flex; flex-direction: column; gap: 8px; align-items: center; color: #ffffff; text-decoration: none; padding: 4px 0"><img src="assets/4c6d4d2e882afcd65cb58f5acb02cd75.png" alt="" style="width: 48px; height: 48px; display: block; object-fit: contain"><span style="text-align: center">Canva</span></a>
+<a class="sw" target="_blank" rel="noopener" href="https://www.microsoft.com/fr-fr/microsoft-365" aria-label="Suite Microsoft (Word, Excel, PowerPoint), site officiel" title="Word, Excel, PowerPoint" style="display: flex; flex-direction: column; gap: 8px; align-items: center; color: #ffffff; text-decoration: none; padding: 4px 0"><img src="assets/8ec9ca4e795ce4fa62a483cd0c1d89df.png" alt="" style="width: 48px; height: 48px; display: block; object-fit: contain"><span style="text-align: center">Suite Microsoft</span></a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section hidden="" class="rv" style="display: none; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: 1.5rem; letter-spacing: 0; text-transform: uppercase">Logiciels</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 20px 12px">
+<a class="sw" target="_blank" rel="noopener" href="https://www.blackmagicdesign.com/fr/products/davinciresolve" aria-label="DaVinci Resolve, site officiel" style="display: flex; flex-direction: column; gap: 10px; align-items: center; width: 96px; color: #ffffff; text-decoration: none; padding: 6px 0">
+<img src="assets/17348556d88ee9248c8d796f075e6fff.png" alt="" style="width: 64px; height: 64px; display: block; object-fit: contain">
+<span style="font-size: 0.875rem; text-align: center">DaVinci Resolve</span>
+</a>
+<a class="sw" target="_blank" rel="noopener" href="https://www.adobe.com/fr/creativecloud.html" aria-label="Suite Adobe (Premiere Pro, After Effects, Photoshop, Lightroom), site officiel" title="Premiere Pro, After Effects, Photoshop, Lightroom" style="display: flex; flex-direction: column; gap: 10px; align-items: center; width: 96px; color: #ffffff; text-decoration: none; padding: 6px 0">
+<img src="assets/b2d0f0ef5aee2e1d673fade62d483315.png" alt="" style="width: 64px; height: 64px; display: block; object-fit: contain">
+<span style="font-size: 0.875rem; text-align: center">Suite Adobe</span>
+</a>
+<a class="sw" target="_blank" rel="noopener" href="https://www.krotosaudio.com/" aria-label="Krotos, site officiel" style="display: flex; flex-direction: column; gap: 10px; align-items: center; width: 96px; color: #ffffff; text-decoration: none; padding: 6px 0">
+<img src="assets/b9bc85d62620f3ec49ffddb7bc62234a.png" alt="" style="width: 64px; height: 64px; display: block; object-fit: contain">
+<span style="font-size: 0.875rem; text-align: center">Krotos</span>
+</a>
+<a class="sw" target="_blank" rel="noopener" href="https://obsproject.com/fr" aria-label="OBS, site officiel" style="display: flex; flex-direction: column; gap: 10px; align-items: center; width: 96px; color: #ffffff; text-decoration: none; padding: 6px 0">
+<img src="assets/21dda4ec31556bcd6c9d6ae77d57848b.png" alt="" style="width: 64px; height: 64px; display: block; object-fit: contain">
+<span style="font-size: 0.875rem; text-align: center">OBS</span>
+</a>
+<a class="sw" target="_blank" rel="noopener" href="https://www.canva.com/fr_fr/" aria-label="Canva, site officiel" style="display: flex; flex-direction: column; gap: 10px; align-items: center; width: 96px; color: #ffffff; text-decoration: none; padding: 6px 0">
+<img src="assets/4c6d4d2e882afcd65cb58f5acb02cd75.png" alt="" style="width: 64px; height: 64px; display: block; object-fit: contain">
+<span style="font-size: 0.875rem; text-align: center">Canva</span>
+</a>
+<a class="sw" target="_blank" rel="noopener" href="https://www.microsoft.com/fr-fr/microsoft-365" aria-label="Suite Microsoft (Word, Excel, PowerPoint), site officiel" title="Word, Excel, PowerPoint" style="display: flex; flex-direction: column; gap: 10px; align-items: center; width: 96px; color: #ffffff; text-decoration: none; padding: 6px 0">
+<img src="assets/8ec9ca4e795ce4fa62a483cd0c1d89df.png" alt="" style="width: 64px; height: 64px; display: block; object-fit: contain">
+<span style="font-size: 0.875rem; text-align: center">Suite Microsoft</span>
+</a>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: 1.5rem; letter-spacing: 0; text-transform: uppercase">Langues</h2>
+<div style="display: flex; flex-direction: column">
+<div style="display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; padding: 12px 0; border-top: 1px solid #2a2a2a">
+<span>Français</span>
+<span style="color: #b8b8b8">Langue maternelle</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; padding: 12px 0; border-top: 1px solid #2a2a2a">
+<span>Anglais</span>
+<span style="color: #b8b8b8">B2</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; padding: 12px 0; border-top: 1px solid #2a2a2a">
+<span>Catalan</span>
+<span style="color: #b8b8b8">B2</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; padding: 12px 0; border-top: 1px solid #2a2a2a; border-bottom: 1px solid #2a2a2a">
+<span>Espagnol</span>
+<span style="color: #b8b8b8">B1</span>
+</div>
+</div>
+</div>
+</section>
+
+<section class="rv" style="display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: 1.5rem; letter-spacing: 0; text-transform: uppercase">Collaborations</h2>
+<div style="overflow: hidden; border-top: 1px solid #2a2a2a; border-bottom: 1px solid #2a2a2a; padding: 24px 0">
+<div class="defile" style="display: flex; width: max-content">
+<div style="display: flex; flex: none">
+<div style="flex: none; margin-right: 16px; min-width: 160px; height: 96px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; text-align: center; padding: 8px 24px"><a href="https://rosexp.fr" target="_blank" rel="noopener" aria-label="Rose Experience" style="display: flex; height: 100%; align-items: center; justify-content: center"><img src="assets/7efe80ab35457f9cf45febaeb72dc187.png" alt="Rose Experience" style="display: block; height: 58px; width: auto"></a></div>
+<div style="flex: none; margin-right: 16px; min-width: 160px; height: 96px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; padding: 8px 24px"><a href="https://www.ynov.com/campus/toulouse" target="_blank" rel="noopener" aria-label="Ynov Campus" style="display: flex; height: 100%; align-items: center; justify-content: center"><img src="assets/4985a353e9266b14ef0f27b4ca303a6d.png" alt="Ynov Campus" style="display: block; height: 49px; width: auto"></a></div>
+<div style="flex: none; margin-right: 16px; min-width: 160px; height: 96px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; padding: 8px 24px"><a href="https://skipy-merch.framer.website" target="_blank" rel="noopener" aria-label="Ski'Py" style="display: flex; height: 100%; align-items: center; justify-content: center"><img src="assets/735f399fffde02c91f066b73540724e8.png" alt="Ski'Py" style="display: block; height: 67px; width: auto"></a></div>
+<div style="flex: none; margin-right: 16px; min-width: 160px; height: 96px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; padding: 8px 24px"><a href="https://esport.oserv.fr" target="_blank" rel="noopener" aria-label="OServ" style="display: flex; height: 100%; align-items: center; justify-content: center"><img src="assets/d310c2589cc2775cd088a9ffa0f3244a.png" alt="OServ" style="display: block; height: 75px; width: auto"></a></div>
+<div style="flex: none; margin-right: 16px; min-width: 160px; height: 96px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; padding: 8px 24px"><a href="https://d33peyes.myshopify.com" target="_blank" rel="noopener" aria-label="DeepEyes" style="display: flex; height: 100%; align-items: center; justify-content: center"><img src="assets/365719f6b3122bd9cfdd1b72a941705e.png" alt="DeepEyes" style="display: block; height: 46px; width: auto"></a></div>
+<div style="flex: none; margin-right: 16px; min-width: 160px; height: 96px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; padding: 8px 24px"><a href="https://www.associationanimo31.fr" target="_blank" rel="noopener" aria-label="Animô31" style="display: flex; height: 100%; align-items: center; justify-content: center"><img src="assets/49bfe9db13b6be34890a7307b1b46176.png" alt="Animô31" style="display: block; height: 80px; width: auto"></a></div>
+</div>
+<div aria-hidden="true" style="display: flex; flex: none">
+<div style="flex: none; margin-right: 16px; min-width: 160px; height: 96px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; padding: 8px 24px"><a href="https://rosexp.fr" target="_blank" rel="noopener" tabindex="-1" style="display: flex; height: 100%; align-items: center; justify-content: center"><img src="assets/7efe80ab35457f9cf45febaeb72dc187.png" alt="" style="display: block; height: 58px; width: auto"></a></div>
+<div style="flex: none; margin-right: 16px; min-width: 160px; height: 96px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; padding: 8px 24px"><a href="https://www.ynov.com/campus/toulouse" target="_blank" rel="noopener" tabindex="-1" style="display: flex; height: 100%; align-items: center; justify-content: center"><img src="assets/4985a353e9266b14ef0f27b4ca303a6d.png" alt="" style="display: block; height: 49px; width: auto"></a></div>
+<div style="flex: none; margin-right: 16px; min-width: 160px; height: 96px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; padding: 8px 24px"><a href="https://skipy-merch.framer.website" target="_blank" rel="noopener" tabindex="-1" style="display: flex; height: 100%; align-items: center; justify-content: center"><img src="assets/735f399fffde02c91f066b73540724e8.png" alt="" style="display: block; height: 67px; width: auto"></a></div>
+<div style="flex: none; margin-right: 16px; min-width: 160px; height: 96px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; padding: 8px 24px"><a href="https://esport.oserv.fr" target="_blank" rel="noopener" tabindex="-1" style="display: flex; height: 100%; align-items: center; justify-content: center"><img src="assets/d310c2589cc2775cd088a9ffa0f3244a.png" alt="" style="display: block; height: 75px; width: auto"></a></div>
+<div style="flex: none; margin-right: 16px; min-width: 160px; height: 96px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; padding: 8px 24px"><a href="https://d33peyes.myshopify.com" target="_blank" rel="noopener" tabindex="-1" style="display: flex; height: 100%; align-items: center; justify-content: center"><img src="assets/365719f6b3122bd9cfdd1b72a941705e.png" alt="" style="display: block; height: 46px; width: auto"></a></div>
+<div style="flex: none; margin-right: 16px; min-width: 160px; height: 96px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; padding: 8px 24px"><a href="https://www.associationanimo31.fr" target="_blank" rel="noopener" tabindex="-1" style="display: flex; height: 100%; align-items: center; justify-content: center"><img src="assets/49bfe9db13b6be34890a7307b1b46176.png" alt="" style="display: block; height: 80px; width: auto"></a></div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+
+<footer style="border-top: 1px solid #2a2a2a">
+<div style="max-width: 1200px; margin: 0 auto; padding: 20px 32px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.06em; color: #b8b8b8">
+<span>© 2026 Noa Morel-Lluis</span>
+<a href="mentions-legales.html" style="color: #b8b8b8; text-decoration: none; padding: 12px 0">Mentions légales</a>
+</div>
+</footer>
+</div>
+</template>
+<script>
+class Component extends DCLogic {
+componentDidMount() {
+var self = this;
+this._last = 0;
+this._onScroll = function (e) {
+var t = e && e.target;
+if (t && (t.tagName === 'TEXTAREA' || t.tagName === 'INPUT')) { return; }
+var y = window.scrollY || document.documentElement.scrollTop || document.body.scrollTop || (t && t.scrollTop) || 0;
+var st = self.state || {};
+if (y > self._last + 4 && y > 80 && !st.navHidden) { self.setState({ navHidden: true }); }
+else if ((y < self._last - 4 || y <= 80) && st.navHidden) { self.setState({ navHidden: false }); }
+self._last = y;
+};
+window.addEventListener('scroll', this._onScroll, true);
+this._rvT = setTimeout(function () { self._setup(); }, 60);
+this._tdI = setInterval(function () { self._today(); }, 1000);
+setTimeout(function () { self._today(); }, 120);
+}
+componentWillUnmount() {
+window.removeEventListener('scroll', this._onScroll, true);
+clearTimeout(this._t);
+clearTimeout(this._t2);
+clearTimeout(this._rvT);
+clearInterval(this._rvI);
+clearInterval(this._tdI);
+if (this._frise && this._onFr) { this._frise.removeEventListener('scroll', this._onFr); }
+if (this._io) { this._io.disconnect(); }
+}
+_syncBar() {
+var fr = document.getElementById('frise');
+if (!fr || !fr.scrollWidth) { return; }
+var w = Math.min(100, fr.clientWidth / fr.scrollWidth * 100);
+var max = fr.scrollWidth - fr.clientWidth;
+var pos = max > 0 ? fr.scrollLeft / max : 0;
+var l = pos * (100 - w);
+var st = this.state || {};
+if (Math.abs((st.tbL || 0) - l) > 0.2 || Math.abs((st.tbW || 0) - w) > 0.2) { this.setState({ tbL: l, tbW: w, tbNow: pos * 100 }); }
+}
+_barDown(e) {
+var self = this;
+var fr = document.getElementById('frise');
+var bar = e.currentTarget;
+if (!fr || !bar) { return; }
+e.preventDefault();
+var move = function (ev) {
+var r = bar.getBoundingClientRect();
+var ratio = Math.max(0, Math.min(1, (ev.clientX - r.left) / r.width));
+fr.scrollLeft = ratio * fr.scrollWidth - fr.clientWidth / 2;
+};
+var up = function () {
+window.removeEventListener('pointermove', move);
+window.removeEventListener('pointerup', up);
+self.setState({ tbDrag: false });
+};
+this.setState({ tbDrag: true });
+move(e);
+window.addEventListener('pointermove', move);
+window.addEventListener('pointerup', up);
+}
+_reduce() {
+return !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+}
+_place(el) {
+var r = el.getBoundingClientRect();
+var top = r.top;
+var bottom = r.bottom;
+var w = window;
+var guard = 0;
+try {
+while (w.frameElement && guard < 5) {
+var f = w.frameElement.getBoundingClientRect();
+var sc = w.innerHeight ? f.height / w.innerHeight : 1;
+top = f.top + top * sc;
+bottom = f.top + bottom * sc;
+w = w.parent;
+guard += 1;
+}
+} catch (err) {}
+var vh = w.innerHeight || 0;
+return { enter: bottom > 0 && top < vh * 0.85, out: bottom <= 0 || top >= vh };
+}
+_setup() {
+var self = this;
+try {
+var els = Array.prototype.slice.call(document.querySelectorAll('.rv'));
+document.documentElement.classList.add('rv-ready');
+var fr = document.getElementById('frise');
+if (fr) { fr.scrollLeft = fr.clientWidth * 0.7; self._frise = fr; self._onFr = function () { self._syncBar(); }; fr.addEventListener('scroll', self._onFr); self._syncBar(); }
+if ('IntersectionObserver' in window) {
+this._io = new IntersectionObserver(function (entries) {
+entries.forEach(function (en) { en.target._seen = en.isIntersecting; });
+}, { threshold: [0, 0.1] });
+els.forEach(function (el) { self._io.observe(el); });
+}
+var check = function () {
+els.forEach(function (el) {
+var p = self._place(el);
+var c = el.querySelector('.cnt');
+if (!el._in && el._seen !== false && p.enter) {
+el._in = true;
+el.classList.add('in');
+if (c) { self._count(c); }
+} else if (el._in && (el._seen === false || p.out)) {
+el._in = false;
+el.classList.remove('in');
+if (c) { self._uncount(c); }
+}
+});
+};
+this._rvI = setInterval(check, 160);
+check();
+} catch (err) {
+document.documentElement.classList.remove('rv-ready');
+}
+}
+_uncount(el) {
+el._run = (el._run || 0) + 1;
+if (el._target) { el.textContent = String(el._target); }
+}
+_count(el) {
+if (!el._target) { el._target = parseInt(el.textContent, 10); }
+var target = el._target;
+if (!target || this._reduce()) { return; }
+var run = (el._run || 0) + 1;
+el._run = run;
+var t0 = null;
+function step(t) {
+if (el._run !== run) { return; }
+if (t0 === null) { t0 = t; }
+var p = Math.min(1, (t - t0) / 1400);
+el.textContent = String(Math.round(target * (1 - Math.pow(1 - p, 3))));
+if (p < 1) { requestAnimationFrame(step); }
+}
+el.textContent = '0';
+requestAnimationFrame(step);
+}
+_today() {
+try {
+var fr = document.getElementById('frise');
+if (!fr) { return; }
+var p = (Date.now() - Date.UTC(2025, 8, 1)) / 864e5 / 1064 * 100;
+p = Math.max(0, Math.min(100, p));
+var ln = document.getElementById('today');
+if (ln) { ln.style.left = 'calc(22px + (100% - 44px) * ' + (p / 100) + ')'; }
+if (!this._scrolled && fr.clientWidth > 0 && fr.scrollWidth > fr.clientWidth) {
+this._scrolled = true;
+var x = 22 + (fr.scrollWidth - 44) * p / 100;
+fr.scrollLeft = Math.max(0, x - fr.clientWidth * 0.75);
+try { fr.dispatchEvent(new Event('scroll')); } catch (e2) {}
+if (this._syncBar) { try { this._syncBar(); } catch (e3) {} }
+}
+Array.prototype.forEach.call(fr.querySelectorAll('.mk'), function (m) {
+if (m.classList.contains('nofill')) { return; }
+var el = m.parentElement;
+var L = parseFloat(el.style.left) || 0;
+var ws = el.style.width || '';
+var W = parseFloat(ws);
+if (!m._c) {
+var cs = getComputedStyle(m);
+var c = cs.backgroundColor;
+if (!c || c === 'transparent' || c === 'rgba(0, 0, 0, 0)') { c = cs.borderTopColor; }
+m._c = c;
+}
+var f = (ws.indexOf('%') > 0 && W > 0) ? (p - L) / W * 100 : (p >= L ? 100 : 0);
+f = Math.max(0, Math.min(100, f));
+m.style.boxSizing = 'border-box';
+m.style.border = '2px solid ' + m._c;
+m.style.background = 'linear-gradient(90deg, ' + m._c + ' ' + f + '%, transparent ' + f + '%)';
+});
+} catch (err) {}
+}
+renderVals() {
+var st = this.state || {};
+var self = this;
+return {
+navY: st.navHidden ? '-100%' : '0',
+tbL: (st.tbL || 0) + '%',
+tbW: (st.tbW || 35) + '%',
+tbNow: Math.round(st.tbNow || 0),
+tbDrag: st.tbDrag ? 'drag' : '',
+barDown: function (e) { self._barDown(e); },
+barKey: function (e) {
+var fr = document.getElementById('frise');
+if (!fr) { return; }
+var step = fr.clientWidth * 0.25;
+if (e.key === 'ArrowRight') { fr.scrollLeft += step; e.preventDefault(); }
+else if (e.key === 'ArrowLeft') { fr.scrollLeft -= step; e.preventDefault(); }
+else if (e.key === 'Home') { fr.scrollLeft = 0; e.preventDefault(); }
+else if (e.key === 'End') { fr.scrollLeft = fr.scrollWidth; e.preventDefault(); }
+}
+};
+}
+}
+</script>
+</body>
+</html>

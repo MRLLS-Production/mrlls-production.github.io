@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio - Noa Morel-Lluis</title>
+<meta name="description" content="Réalisations audiovisuelles à Toulouse">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MRLLS Production">
+<meta property="og:title" content="MRLLS Production">
+<meta property="og:description" content="Réalisations audiovisuelles à Toulouse">
+<meta property="og:image" content="https://mrlls.netlify.app/assets/apercu.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<script>
+(function(){var m={"index.html": "", "experience.html": "experience", "portfolio.html": "portfolio", "contact.html": "contact"};var p=location.pathname.split('/').pop()||'index.html';
+if(window.matchMedia&&matchMedia('(max-width: 700px)').matches&&m[p]!==undefined){location.replace('m.html'+(m[p]?'#'+m[p]:''));}})();
+</script>
+<script src="js/dc-lite.js"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Inter+Tight:wght@800&amp;family=Space+Grotesk:wght@500;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#ffffff}a:hover{color:#b8b8b8}
+.mrlls{display:inline-block;letter-spacing:-0.01em;transition:letter-spacing .6s ease;animation:mrlls-color 6s ease-in-out infinite}
+.mrlls:hover,.mrlls:focus-visible{letter-spacing:0.08em}
+.mrlls-txt{color:#ffffff}
+.mrlls:hover .mrlls-txt,.mrlls:focus-visible .mrlls-txt{color:inherit}
+.mrlls-dot{display:inline-block}
+.mrlls:hover .mrlls-dot{animation:mrlls-hop 1.2s ease-in-out infinite}
+@keyframes mrlls-color{0%,100%{color:#a78bfa}33%{color:#fb923c}66%{color:#4ade80}}
+@keyframes mrlls-hop{0%,100%{transform:translateY(0)}50%{transform:translateY(-0.18em)}}
+@media (prefers-reduced-motion: reduce){.mrlls,.mrlls:hover{animation:none;color:#a78bfa}.mrlls:hover .mrlls-dot{animation:none}}
+.pf-img{transition:transform 1.1s cubic-bezier(.2,.7,.2,1),filter 1.1s cubic-bezier(.2,.7,.2,1)}
+.pf:hover .pf-img,.pf:focus-visible .pf-img{transform:scale(1.06);filter:brightness(.85)}
+.pf-txt{opacity:0;transition:opacity .6s ease}
+.pf:hover .pf-txt,.pf:focus-visible .pf-txt{opacity:1}
+.pf-txt>span{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.pf-txt>span+span{transition-delay:.08s}
+.pf:hover .pf-txt>span,.pf:focus-visible .pf-txt>span{opacity:1;transform:none;transition-delay:.12s}
+.pf:hover .pf-txt>span+span,.pf:focus-visible .pf-txt>span+span{transition-delay:.22s}
+@media (hover: none){.pf-txt>span{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){.pf-txt>span{transition:none;transform:none}}
+.pf:focus-visible{outline:2px solid #ffffff;outline-offset:2px}
+@media (hover: none){.pf-txt{opacity:1}}
+@media (prefers-reduced-motion: reduce){.pf-img,.pf-txt{transition:none}}
+header:focus-within{transform:none !important}
+@media (prefers-reduced-motion: reduce){header{transition:none !important}}
+.pg{animation:pagein .7s ease both}
+@keyframes pagein{from{opacity:0}to{opacity:1}}
+.nl{position:relative}
+.nl:hover,.nl:focus-visible{color:#ffffff !important}
+.nl:not([aria-current])::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:1px;background:#ffffff;transform:scaleX(0);transform-origin:left;transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.nl:not([aria-current]):hover::after,.nl:not([aria-current]):focus-visible::after{transform:scaleX(1)}
+.rv-ready .rv{opacity:0;transform:translateY(28px)}
+.rv-ready .rv.in{opacity:1;transform:none;transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.nm{display:block;overflow:hidden;padding-bottom:0.06em}
+.nm>span{display:block;animation:nmup 1s cubic-bezier(.2,.7,.2,1) both}
+.nm:nth-child(2)>span{animation-delay:.18s}
+@keyframes nmup{from{transform:translateY(112%)}to{transform:none}}
+.rv-ready .rv .tl-bar{transform:scaleX(0);transform-origin:left}
+.rv-ready .rv.in .tl-bar{transform:none;transition:transform 1.1s cubic-bezier(.2,.7,.2,1) .35s,background-color .3s ease}
+.rv-ready .rv .tl-pt{transform:scale(0)}
+.rv-ready .rv.in .tl-pt{transform:none;transition:transform .5s cubic-bezier(.3,1.6,.5,1) 1.3s,background-color .3s ease}
+.rv-ready .rv.in .tl-p2{transition-delay:1.55s,0s}
+.rv-ready .rv .cas>*{opacity:0;transform:translateY(24px)}
+.rv-ready .rv.in .cas>*{opacity:1;transform:none;transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv-ready .rv.in .cas>*:nth-child(1){transition-delay:.2s}
+.rv-ready .rv.in .cas>*:nth-child(2){transition-delay:.35s}
+.rv-ready .rv.in .cas>*:nth-child(3){transition-delay:.5s}
+.rv-ready .rv.in .cas>*:nth-child(4){transition-delay:.65s}
+input,textarea{transition:border-color .35s ease,box-shadow .35s ease}
+input:focus,textarea:focus{outline:none;border-color:#ffffff !important;box-shadow:0 0 0 1px #ffffff}
+.sb{width:230px;transition:width .45s cubic-bezier(.2,.7,.2,1),background-color .3s ease}
+.sb span{white-space:nowrap;transition:opacity .2s ease}
+.sb svg{position:absolute;left:50%;top:50%;margin:-11px 0 0 -11px;stroke-dasharray:24;stroke-dashoffset:24}
+.sb.on{width:48px;background:#4ade80 !important}
+.sb.on span{opacity:0}
+.sb.on svg{stroke-dashoffset:0;transition:stroke-dashoffset .4s ease .35s}
+@media (prefers-reduced-motion: reduce){.pg,.nm>span{animation:none}.rv-ready .rv,.rv-ready .rv .cas>*,.rv-ready .rv .tl-bar,.rv-ready .rv .tl-pt{opacity:1;transform:none;transition:none}}
+.pf{transition:transform .15s ease}
+.pf:active{transform:scale(0.98)}
+.bob svg{animation:bob 1.6s ease-in-out infinite,mrlls-color 6s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(-4px)}50%{transform:translateY(6px)}}
+@media (prefers-reduced-motion: reduce){.bob svg{animation:none}}
+
+@media (max-width: 700px){
+header>div{padding:12px 20px !important;gap:8px 16px !important}
+header nav{gap:18px !important;font-size:0.8125rem !important}
+header .mrlls{font-size:1.25rem !important}
+main [style*="max-width: 1200px"],main [style*="max-width: 1264px"],footer>div{padding-left:20px !important;padding-right:20px !important}
+main [style*="padding: 72px 32px"],main [style*="padding: 40px 32px"],main [style*="padding: 32px"]{padding-top:32px !important;padding-bottom:48px !important}
+main [style*="gap: 56px"]{gap:40px !important}
+main [style*="min-height: calc(100vh"]{min-height:0 !important;max-height:none !important;gap:28px !important}
+main a[style*="white-space: nowrap"]{white-space:normal !important;overflow-wrap:anywhere}
+main [style*="font-size: 5.5rem"]{font-size:4rem !important}
+main [style*="grid-template-columns: repeat(6, 1fr)"]{grid-template-columns:1fr 1fr !important}
+main [style*="grid-template-columns: repeat(6, 1fr)"]>*{grid-column:auto !important;grid-row:auto !important}
+main [style*="grid-template-columns: repeat(6, 1fr)"]>*:first-child{grid-column:1 / -1 !important}
+main [style*="minmax(300px, 1fr)"]{grid-template-columns:1fr !important}
+main [style*="gap: 40px 48px"]{gap:32px !important}
+.fm>div>:first-child{width:auto !important;flex-basis:100% !important}
+}
+</style>
+<style>a.mrlls{font-family:'Inter Tight',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif !important;font-weight:800 !important;font-size:1.5rem;text-decoration:none !important;line-height:1.2;padding:8px 0}a.mrlls .mrlls-txt{color:#ffffff}body{font-family:Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}@media (max-width: 700px){header>div{padding:8px 16px 0 !important;gap:0 !important}header nav{width:100%;justify-content:space-between;gap:0 !important;font-size:0.75rem !important;letter-spacing:0.04em !important}header .mrlls{font-size:1.25rem !important;white-space:nowrap}}</style>
+</head>
+<body>
+<template id="dc-root">
+<div class="pg" style="font-family: Inter, sans-serif; color: #ffffff; background: #000000; line-height: 1.5; min-height: 100vh; display: flex; flex-direction: column">
+<header style="position: sticky; top: 0; z-index: 30; background: #000000; border-bottom: 1px solid #2a2a2a; transition: transform 0.35s ease; transform: translateY({{ navY }})">
+<div style="max-width: 1200px; margin: 0 auto; padding: 20px 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<a href="index.html" class="mrlls" aria-label="MRLLS, retour à l'accueil" style="font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: 1.5rem; color: #ffffff; text-decoration: none; padding: 8px 0"><span class="mrlls-txt">MRLLS</span><span class="mrlls-dot">.</span></a>
+<nav style="display: flex; flex-wrap: wrap; gap: 32px; font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.06em">
+<a class="nl" href="index.html" style="color: #b8b8b8; text-decoration: none; padding: 12px 0">Accueil</a>
+<a class="nl" href="experience.html" style="color: #b8b8b8; text-decoration: none; padding: 12px 0">Expérience</a>
+<a class="nl" href="portfolio.html" aria-current="page" style="color: #ffffff; text-decoration: none; padding: 12px 0; border-bottom: 1px solid #ffffff">Portfolio</a>
+<a class="nl" href="contact.html" style="color: #b8b8b8; text-decoration: none; padding: 12px 0">Contact</a>
+</nav>
+</div>
+</header>
+
+<main style="flex-grow: 1">
+<section style="position: relative; min-height: 40rem; box-sizing: border-box; padding: 48px 32px; display: flex; align-items: center; justify-content: center; text-align: center; background: #141414; border-bottom: 1px solid #2a2a2a">
+<img src="assets/5e74d655e2fdd34f4796cdef7665467c.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; filter: brightness(1.2)">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: radial-gradient(ellipse 55% 60% at 50% 50%, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.35) 65%, rgba(0,0,0,0.55) 100%), linear-gradient(to bottom, rgba(0,0,0,0) 70%, #000000 100%)"></div>
+<div style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 12px">
+<p style="margin: 0; font-size: 1.125rem; letter-spacing: 0.02em; text-transform: uppercase">Noa Morel-Lluis</p>
+<h1 style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: clamp(3rem, 10vw, 7.5rem); line-height: 0.98; letter-spacing: -0.01em; text-transform: uppercase">Portfolio</h1>
+<p style="margin: 0; font-size: 1.125rem; letter-spacing: 0.02em; text-transform: uppercase">Toulouse</p>
+<a href="#projets" class="bob" aria-label="Voir les projets" style="margin-top: 12px; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; color: #ffffff"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16"></path><path d="M6 14l6 6 6-6"></path></svg></a>
+</div>
+</section>
+
+<section class="rv" id="projets" style="max-width: 1200px; margin: 0 auto; padding: 72px 32px 96px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
+<p style="margin: 0; flex: none; width: 72px; font-size: 0.8125rem; letter-spacing: 0.16em; text-transform: uppercase; color: #b8b8b8">Genre</p>
+<sc-for list="{{ genres }}" as="c" hint-placeholder-count="6">
+<button type="button" aria-pressed="{{ c.on }}" onClick="{{ c.pick }}" style="font: inherit; font-size: 0.9375rem; padding: 10px 18px; min-height: 44px; border-radius: 999px; cursor: pointer; background: {{ c.bg }}; color: {{ c.fg }}; border: 1px solid {{ c.bd }}">{{ c.label }}</button>
+</sc-for>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
+<p style="margin: 0; flex: none; width: 72px; font-size: 0.8125rem; letter-spacing: 0.16em; text-transform: uppercase; color: #b8b8b8">Poste</p>
+<sc-for list="{{ postes }}" as="c" hint-placeholder-count="8">
+<button type="button" aria-pressed="{{ c.on }}" onClick="{{ c.pick }}" style="font: inherit; font-size: 0.9375rem; padding: 10px 18px; min-height: 44px; border-radius: 999px; cursor: pointer; background: {{ c.bg }}; color: {{ c.fg }}; border: 1px solid {{ c.bd }}">{{ c.label }}</button>
+</sc-for>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px">
+<sc-for list="{{ all }}" as="it" hint-placeholder-count="6">
+<a class="pf" href="{{ it.href }}" onClick="{{ it.open }}" style="position: relative; display: {{ it.disp }}; aspect-ratio: 16 / 9; overflow: hidden; background: #141414; border: 1px solid #2a2a2a; color: #ffffff; text-decoration: none">
+<span class="pf-img" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: #b8b8b8; font-size: 0.875rem">{{ it.img }}<img src="{{ it.src2 }}" alt="" style="position: absolute; top: 0; right: 0; width: 62%; height: 100%; z-index: 1; -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 38%); mask-image: linear-gradient(to right, transparent 0%, #000 38%); object-fit: cover; object-position: {{ it.pos2 }}; display: {{ it.src2Disp }}"><img src="{{ it.src }}" alt="" style="position: absolute; top: 0; left: 0; width: {{ it.w }}; height: 100%; object-fit: {{ it.fit }}; background: #000000; object-position: {{ it.pos }}; display: {{ it.srcDisp }}"></span>
+<span class="pf-txt" style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 6px; padding: 20px; background: rgba(0, 0, 0, 0.45)">
+<span style="font-family: 'Inter Tight', Inter, sans-serif; font-weight: 800; font-size: 1.75rem; line-height: 1.1; text-transform: uppercase; text-shadow: 0 2px 12px rgba(0,0,0,.5)">{{ it.title }}</span>
+<span style="font-size: 0.8125rem; letter-spacing: 0.14em; text-transform: uppercase; color: #ffffff">{{ it.genre }}</span>
+</span>
+</a>
+</sc-for>
+</div>
+<sc-if value="{{ none }}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; color: #b8b8b8">Aucun projet ne correspond à cette sélection pour le moment.</p>
+</sc-if>
+</section>
+</main>
+
+<footer style="border-top: 1px solid #2a2a2a">
+<div style="max-width: 1200px; margin: 0 auto; padding: 20px 32px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.06em; color: #b8b8b8">
+<span>© 2026 Noa Morel-Lluis</span>
+<a href="mentions-legales.html" style="color: #b8b8b8; text-decoration: none; padding: 12px 0">Mentions légales</a>
+</div>
+</footer>
+</div>
+</template>
+<script>
+class Component extends DCLogic {
+componentDidMount() {
+var self = this;
+this._last = 0;
+this._onScroll = function (e) {
+var t = e && e.target;
+if (t && (t.tagName === 'TEXTAREA' || t.tagName === 'INPUT')) { return; }
+var y = window.scrollY || document.documentElement.scrollTop || document.body.scrollTop || (t && t.scrollTop) || 0;
+var st = self.state || {};
+if (y > self._last + 4 && y > 80 && !st.navHidden) { self.setState({ navHidden: true }); }
+else if ((y < self._last - 4 || y <= 80) && st.navHidden) { self.setState({ navHidden: false }); }
+self._last = y;
+};
+window.addEventListener('scroll', this._onScroll, true);
+this._rvT = setTimeout(function () { self._setup(); }, 60);
+}
+componentWillUnmount() {
+window.removeEventListener('scroll', this._onScroll, true);
+clearTimeout(this._t);
+clearTimeout(this._t2);
+clearTimeout(this._rvT);
+clearInterval(this._rvI);
+if (this._io) { this._io.disconnect(); }
+}
+_reduce() {
+return !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+}
+_place(el) {
+var r = el.getBoundingClientRect();
+var top = r.top;
+var bottom = r.bottom;
+var w = window;
+var guard = 0;
+try {
+while (w.frameElement && guard < 5) {
+var f = w.frameElement.getBoundingClientRect();
+var sc = w.innerHeight ? f.height / w.innerHeight : 1;
+top = f.top + top * sc;
+bottom = f.top + bottom * sc;
+w = w.parent;
+guard += 1;
+}
+} catch (err) {}
+var vh = w.innerHeight || 0;
+return { enter: bottom > 0 && top < vh * 0.85, out: bottom <= 0 || top >= vh };
+}
+_setup() {
+var self = this;
+try {
+var els = Array.prototype.slice.call(document.querySelectorAll('.rv'));
+document.documentElement.classList.add('rv-ready');
+if ('IntersectionObserver' in window) {
+this._io = new IntersectionObserver(function (entries) {
+entries.forEach(function (en) { en.target._seen = en.isIntersecting; });
+}, { threshold: [0, 0.1] });
+els.forEach(function (el) { self._io.observe(el); });
+}
+var check = function () {
+els.forEach(function (el) {
+var p = self._place(el);
+var c = el.querySelector('.cnt');
+if (!el._in && el._seen !== false && p.enter) {
+el._in = true;
+el.classList.add('in');
+if (c) { self._count(c); }
+} else if (el._in && (el._seen === false || p.out)) {
+el._in = false;
+el.classList.remove('in');
+if (c) { self._uncount(c); }
+}
+});
+};
+this._rvI = setInterval(check, 160);
+check();
+} catch (err) {
+document.documentElement.classList.remove('rv-ready');
+}
+}
+_uncount(el) {
+el._run = (el._run || 0) + 1;
+if (el._target) { el.textContent = String(el._target); }
+}
+_count(el) {
+if (!el._target) { el._target = parseInt(el.textContent, 10); }
+var target = el._target;
+if (!target || this._reduce()) { return; }
+var run = (el._run || 0) + 1;
+el._run = run;
+var t0 = null;
+function step(t) {
+if (el._run !== run) { return; }
+if (t0 === null) { t0 = t; }
+var p = Math.min(1, (t - t0) / 1400);
+el.textContent = String(Math.round(target * (1 - Math.pow(1 - p, 3))));
+if (p < 1) { requestAnimationFrame(step); }
+}
+el.textContent = '0';
+requestAnimationFrame(step);
+}
+_flip(els, before) {
+if (this._reduce()) { return; }
+els.forEach(function (el, i) {
+if (el.offsetParent === null || !el.animate) { return; }
+var a = before[i];
+var n = el.getBoundingClientRect();
+if (!a) { el.animate([{ opacity: 0, transform: 'scale(0.9)' }, { opacity: 1, transform: 'none' }], { duration: 380, easing: 'ease' }); return; }
+var dx = a.left - n.left;
+var dy = a.top - n.top;
+if (dx || dy) { el.animate([{ transform: 'translate(' + dx + 'px,' + dy + 'px)' }, { transform: 'none' }], { duration: 480, easing: 'cubic-bezier(0.2, 0.7, 0.2, 1)' }); }
+});
+}
+renderVals() {
+var projects = [
+{ title: 'Le Bonheur Des Rues', genre: 'Photo-Récit', postes: ['Réalisateur'], img: '', src: 'assets/46fcb65de26c73af420d58d9e2c29fcb.jpg', pos: '68% center', href: 'le-bonheur-des-rues.html' },
+{ title: 'In Medias Res', genre: 'Court-Métrage', postes: ['Réalisateur', 'Scénariste', 'Mixeur', 'Étalonneur'], img: '', src: 'assets/08070a8f1a7ee637b98ecac3ca7a7c98.jpg', pos: '55% center', href: 'in-medias-res.html' },
+{ title: '5 Étoiles', genre: 'Podcast', postes: ['Auteur', 'Ingénieur Son'], img: '', src: 'assets/80dce0b1d085b6e34103514fe14c75e0.jpg', pos: '50% 62%', href: '5-etoiles.html' },
+{ title: 'Fast Life : Margaux Costes', genre: 'Interview', postes: ['Réalisateur'], img: '', src: 'assets/a21a1565d6de1207b6dbfd6efdc05308.jpg', pos: 'center 40%', src2: 'assets/f0cb9cff5d21cabf11906c42f0e915a2.jpg', pos2: 'center', href: 'fast-life.html' }
+];
+var ord = ['5 Étoiles', 'In Medias Res', 'Fast Life : Margaux Costes', 'Le Bonheur Des Rues'];
+projects.sort(function (a, b) { return ord.indexOf(a.title) - ord.indexOf(b.title); });
+var genreList = ['Tous', 'Court-Métrage', 'Interview', 'Photo-Récit', 'Podcast'];
+var posteList = ['Tous', 'Auteur', 'Étalonneur', 'Ingénieur Son', 'Mixeur', 'Réalisateur', 'Scénariste'];
+var st = this.state || {};
+var g = st.genre || 'Tous';
+var p = st.poste || 'Tous';
+var self = this;
+function chips(list, cur, key) {
+return list.map(function (l) {
+var on = l === cur;
+var next = {};
+next[key] = l;
+return { label: l, on: on, bg: on ? '#ffffff' : 'transparent', fg: on ? '#000000' : '#ffffff', bd: on ? '#ffffff' : '#4d4d4d', pick: function () {
+var els = Array.prototype.slice.call(document.querySelectorAll('.pf'));
+var before = els.map(function (el) { return el.offsetParent === null ? null : el.getBoundingClientRect(); });
+self.setState(next, function () { self._flip(els, before); });
+} };
+});
+}
+var count = 0;
+var all = projects.map(function (x) {
+var match = (g === 'Tous' || x.genre === g) && (p === 'Tous' || x.postes.indexOf(p) !== -1);
+if (match) { count += 1; }
+var real = x.href.indexOf('.html') !== -1;
+return { title: x.title, genre: x.genre, img: x.img, src: x.src || '', pos: x.pos || 'center', fit: x.fit || 'cover', src2: x.src2 || '', pos2: x.pos2 || 'center', src2Disp: x.src2 ? 'block' : 'none', w: x.src2 ? '62%' : '100%', srcDisp: x.src ? 'block' : 'none', href: x.href, disp: match ? 'block' : 'none', open: function (e) {
+if (!real) { if (e && e.preventDefault) { e.preventDefault(); } }
+} };
+});
+return { navY: st.navHidden ? '-100%' : '0', genres: chips(genreList, g, 'genre'), postes: chips(posteList, p, 'poste'), all: all, none: count === 0, ovOn: !!st.ovOn, ov: st.ov || { l: '0px', t: '0px', w: '0px', h: '0px', title: '' } };
+}
+}
+</script>
+</body>
+</html>
